@@ -1,0 +1,6 @@
+- insert:
+    - id: turn-guard
+      name: 'dsh-turn-guard'
+      config:
+        turnLimit: 90
+        checkEverySteps: 5

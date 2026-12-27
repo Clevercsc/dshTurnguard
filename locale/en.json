@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Turn Guard",
+    "description": "Counts assistant model turns per session and runs a compaction before the provider turn limit is reached, so a long task can continue in the same session.",
+    "detail": "docs/DETAIL.md"
+  }
+}
